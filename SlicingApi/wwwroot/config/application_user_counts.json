@@ -1,0 +1,22 @@
+{
+  "hd_video": 5000,
+  "cloud_gaming": 2000,
+  "factory_automation": 500,
+  "smart_metering": 10000,
+  
+  "vr": 500,
+  "remote_surgery": 5,
+  "surveillance_camera": 2000,
+  "autonomous_car": 1000,
+  "autonomous_vehicle": 1000,
+  "voice_over_nr": 50000,
+  "smart_city": 50000,
+  "emergency_services": 200,
+  "remote_education": 10000,
+  "agriculture_monitoring": 5000,
+  "smart_home": 10000,
+  "logistics_tracking": 3000,
+  "massive_connectivity": 100000,
+  "mission_critical": 100,
+  "generic": 1000
+} 

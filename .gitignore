@@ -1,0 +1,55 @@
+# General
+.vscode/
+.idea/
+*.log
+*.tmp
+*.DS_Store
+
+# .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Node / React (slice-control-panel)
+slice-control-panel/node_modules/
+slice-control-panel/dist/
+slice-control-panel/dist-ssr/
+slice-control-panel/.turbo/
+slice-control-panel/.vite/
+slice-control-panel/npm-debug.log*
+slice-control-panel/yarn-error.log*
+slice-control-panel/pnpm-lock.yaml
+# Eğer npm lock dosyasını commit etmek istemezsen, aşağıdaki satırı açabilirsin:
+# slice-control-panel/package-lock.json
+
+# TypeScript artefacts
+*.tsbuildinfo
+
+# Python
+**/.venv/
+**/venv/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# LLM / model and large weight files
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Environment / secrets
+*.env
+*.env.*
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+

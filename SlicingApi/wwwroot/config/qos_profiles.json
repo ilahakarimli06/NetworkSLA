@@ -1,0 +1,465 @@
+{
+
+  "computed_slice_profiles": {
+    "hd_video": {
+      "eMBB": {
+        "application_type": "hd_video",
+        "slice_type": "eMBB",
+        "gbr_kbps": 4000,
+        "mbr_kbps": 20000,
+        "spectral_efficiency": 4.0
+      },
+      "URLLC": {
+        "application_type": "hd_video",
+        "slice_type": "URLLC",
+        "gbr_kbps": 5200,
+        "mbr_kbps": 18000,
+        "spectral_efficiency": 4.0
+      },
+      "mMTC": {
+        "application_type": "hd_video",
+        "slice_type": "mMTC",
+        "gbr_kbps": 800,
+        "mbr_kbps": 10000,
+        "spectral_efficiency": 4.0
+      }
+    },
+    "cloud_gaming": {
+      "eMBB": {
+        "application_type": "cloud_gaming",
+        "slice_type": "eMBB",
+        "gbr_kbps": 15000,
+        "mbr_kbps": 50000,
+        "spectral_efficiency": 4.0
+      },
+      "URLLC": {
+        "application_type": "cloud_gaming",
+        "slice_type": "URLLC",
+        "gbr_kbps": 19500,
+        "mbr_kbps": 45000,
+        "spectral_efficiency": 4.0
+      },
+      "mMTC": {
+        "application_type": "cloud_gaming",
+        "slice_type": "mMTC",
+        "gbr_kbps": 3000,
+        "mbr_kbps": 25000,
+        "spectral_efficiency": 4.0
+      }
+    },
+    "factory_automation": {
+      "eMBB": {
+        "application_type": "factory_automation",
+        "slice_type": "eMBB",
+        "gbr_kbps": 1000,
+        "mbr_kbps": 2000,
+        "spectral_efficiency": 2.5
+      },
+      "URLLC": {
+        "application_type": "factory_automation",
+        "slice_type": "URLLC",
+        "gbr_kbps": 1300,
+        "mbr_kbps": 1800,
+        "spectral_efficiency": 2.5
+      },
+      "mMTC": {
+        "application_type": "factory_automation",
+        "slice_type": "mMTC",
+        "gbr_kbps": 200,
+        "mbr_kbps": 1000,
+        "spectral_efficiency": 2.5
+      }
+    },
+    "smart_metering": {
+      "eMBB": {
+        "application_type": "smart_metering",
+        "slice_type": "eMBB",
+        "gbr_kbps": 64,
+        "mbr_kbps": 128,
+        "spectral_efficiency": 2.0
+      },
+      "URLLC": {
+        "application_type": "smart_metering",
+        "slice_type": "URLLC",
+        "gbr_kbps": 83,
+        "mbr_kbps": 115,
+        "spectral_efficiency": 2.0
+      },
+      "mMTC": {
+        "application_type": "smart_metering",
+        "slice_type": "mMTC",
+        "gbr_kbps": 13,
+        "mbr_kbps": 64,
+        "spectral_efficiency": 2.0
+      }
+    },
+    "voice_over_nr": {
+      "eMBB": {
+        "application_type": "voice_over_nr",
+        "slice_type": "eMBB",
+        "gbr_kbps": 64,
+        "mbr_kbps": 64,
+        "spectral_efficiency": 2.0
+      },
+      "URLLC": {
+        "application_type": "voice_over_nr",
+        "slice_type": "URLLC",
+        "gbr_kbps": 83,
+        "mbr_kbps": 83,
+        "spectral_efficiency": 2.0
+      },
+      "mMTC": {
+        "application_type": "voice_over_nr",
+        "slice_type": "mMTC",
+        "gbr_kbps": 13,
+        "mbr_kbps": 32,
+        "spectral_efficiency": 2.0
+      }
+    },
+    "autonomous_car": {
+      "eMBB": {
+        "application_type": "autonomous_car",
+        "slice_type": "eMBB",
+        "gbr_kbps": 50,
+        "mbr_kbps": 100,
+        "spectral_efficiency": 2.0
+      },
+      "URLLC": {
+        "application_type": "autonomous_car",
+        "slice_type": "URLLC",
+        "gbr_kbps": 65,
+        "mbr_kbps": 90,
+        "spectral_efficiency": 2.0
+      },
+      "mMTC": {
+        "application_type": "autonomous_car",
+        "slice_type": "mMTC",
+        "gbr_kbps": 10,
+        "mbr_kbps": 50,
+        "spectral_efficiency": 2.0
+      }
+    },
+    "surveillance_camera": {
+      "eMBB": {
+        "application_type": "surveillance_camera",
+        "slice_type": "eMBB",
+        "gbr_kbps": 1500,
+        "mbr_kbps": 4000,
+        "spectral_efficiency": 2.5
+      },
+      "URLLC": {
+        "application_type": "surveillance_camera",
+        "slice_type": "URLLC",
+        "gbr_kbps": 1950,
+        "mbr_kbps": 3600,
+        "spectral_efficiency": 2.5
+      },
+      "mMTC": {
+        "application_type": "surveillance_camera",
+        "slice_type": "mMTC",
+        "gbr_kbps": 300,
+        "mbr_kbps": 2000,
+        "spectral_efficiency": 2.5
+      }
+    },
+    "vr": {
+      "eMBB": {
+        "application_type": "vr",
+        "slice_type": "eMBB",
+        "gbr_kbps": 25000,
+        "mbr_kbps": 100000,
+        "spectral_efficiency": 5.0
+      },
+      "URLLC": {
+        "application_type": "vr",
+        "slice_type": "URLLC",
+        "gbr_kbps": 32500,
+        "mbr_kbps": 90000,
+        "spectral_efficiency": 5.0
+      },
+      "mMTC": {
+        "application_type": "vr",
+        "slice_type": "mMTC",
+        "gbr_kbps": 5000,
+        "mbr_kbps": 50000,
+        "spectral_efficiency": 5.0
+      }
+    },
+    "remote_surgery": {
+      "eMBB": {
+        "application_type": "remote_surgery",
+        "slice_type": "eMBB",
+        "gbr_kbps": 15000,
+        "mbr_kbps": 30000,
+        "spectral_efficiency": 2.5
+      },
+      "URLLC": {
+        "application_type": "remote_surgery",
+        "slice_type": "URLLC",
+        "gbr_kbps": 19500,
+        "mbr_kbps": 27000,
+        "spectral_efficiency": 2.5
+      },
+      "mMTC": {
+        "application_type": "remote_surgery",
+        "slice_type": "mMTC",
+        "gbr_kbps": 3000,
+        "mbr_kbps": 15000,
+        "spectral_efficiency": 2.5
+      }
+    },
+    "autonomous_vehicle": {
+      "eMBB": {
+        "application_type": "autonomous_vehicle",
+        "slice_type": "eMBB",
+        "gbr_kbps": 3000,
+        "mbr_kbps": 6000,
+        "spectral_efficiency": 3.0
+      },
+      "URLLC": {
+        "application_type": "autonomous_vehicle",
+        "slice_type": "URLLC",
+        "gbr_kbps": 3900,
+        "mbr_kbps": 5400,
+        "spectral_efficiency": 3.0
+      },
+      "mMTC": {
+        "application_type": "autonomous_vehicle",
+        "slice_type": "mMTC",
+        "gbr_kbps": 600,
+        "mbr_kbps": 3000,
+        "spectral_efficiency": 3.0
+      }
+    },
+    "smart_city": {
+      "eMBB": {
+        "application_type": "smart_city",
+        "slice_type": "eMBB",
+        "gbr_kbps": 2000,
+        "mbr_kbps": 8000,
+        "spectral_efficiency": 3.5
+      },
+      "URLLC": {
+        "application_type": "smart_city",
+        "slice_type": "URLLC",
+        "gbr_kbps": 2600,
+        "mbr_kbps": 7200,
+        "spectral_efficiency": 3.5
+      },
+      "mMTC": {
+        "application_type": "smart_city",
+        "slice_type": "mMTC",
+        "gbr_kbps": 400,
+        "mbr_kbps": 4000,
+        "spectral_efficiency": 3.5
+      }
+    },
+    "emergency_services": {
+      "eMBB": {
+        "application_type": "emergency_services",
+        "slice_type": "eMBB",
+        "gbr_kbps": 5000,
+        "mbr_kbps": 15000,
+        "spectral_efficiency": 3.0
+      },
+      "URLLC": {
+        "application_type": "emergency_services",
+        "slice_type": "URLLC",
+        "gbr_kbps": 6500,
+        "mbr_kbps": 13500,
+        "spectral_efficiency": 3.0
+      },
+      "mMTC": {
+        "application_type": "emergency_services",
+        "slice_type": "mMTC",
+        "gbr_kbps": 1000,
+        "mbr_kbps": 7500,
+        "spectral_efficiency": 3.0
+      }
+    },
+    "remote_education": {
+      "eMBB": {
+        "application_type": "remote_education",
+        "slice_type": "eMBB",
+        "gbr_kbps": 3000,
+        "mbr_kbps": 12000,
+        "spectral_efficiency": 3.5
+      },
+      "URLLC": {
+        "application_type": "remote_education",
+        "slice_type": "URLLC",
+        "gbr_kbps": 3900,
+        "mbr_kbps": 10800,
+        "spectral_efficiency": 3.5
+      },
+      "mMTC": {
+        "application_type": "remote_education",
+        "slice_type": "mMTC",
+        "gbr_kbps": 600,
+        "mbr_kbps": 6000,
+        "spectral_efficiency": 3.5
+      }
+    },
+    "agriculture_monitoring": {
+      "eMBB": {
+        "application_type": "agriculture_monitoring",
+        "slice_type": "eMBB",
+        "gbr_kbps": 500,
+        "mbr_kbps": 2000,
+        "spectral_efficiency": 2.5
+      },
+      "URLLC": {
+        "application_type": "agriculture_monitoring",
+        "slice_type": "URLLC",
+        "gbr_kbps": 650,
+        "mbr_kbps": 1800,
+        "spectral_efficiency": 2.5
+      },
+      "mMTC": {
+        "application_type": "agriculture_monitoring",
+        "slice_type": "mMTC",
+        "gbr_kbps": 100,
+        "mbr_kbps": 1000,
+        "spectral_efficiency": 2.5
+      }
+    },
+    "smart_home": {
+      "eMBB": {
+        "application_type": "smart_home",
+        "slice_type": "eMBB",
+        "gbr_kbps": 1000,
+        "mbr_kbps": 4000,
+        "spectral_efficiency": 3.0
+      },
+      "URLLC": {
+        "application_type": "smart_home",
+        "slice_type": "URLLC",
+        "gbr_kbps": 1300,
+        "mbr_kbps": 3600,
+        "spectral_efficiency": 3.0
+      },
+      "mMTC": {
+        "application_type": "smart_home",
+        "slice_type": "mMTC",
+        "gbr_kbps": 200,
+        "mbr_kbps": 2000,
+        "spectral_efficiency": 3.0
+      }
+    },
+    "logistics_tracking": {
+      "eMBB": {
+        "application_type": "logistics_tracking",
+        "slice_type": "eMBB",
+        "gbr_kbps": 1500,
+        "mbr_kbps": 6000,
+        "spectral_efficiency": 3.0
+      },
+      "URLLC": {
+        "application_type": "logistics_tracking",
+        "slice_type": "URLLC",
+        "gbr_kbps": 1950,
+        "mbr_kbps": 5400,
+        "spectral_efficiency": 3.0
+      },
+      "mMTC": {
+        "application_type": "logistics_tracking",
+        "slice_type": "mMTC",
+        "gbr_kbps": 300,
+        "mbr_kbps": 3000,
+        "spectral_efficiency": 3.0
+      }
+    },
+    "massive_connectivity": {
+      "eMBB": {
+        "application_type": "massive_connectivity",
+        "slice_type": "eMBB",
+        "gbr_kbps": 100,
+        "mbr_kbps": 500,
+        "spectral_efficiency": 2.0
+      },
+      "URLLC": {
+        "application_type": "massive_connectivity",
+        "slice_type": "URLLC",
+        "gbr_kbps": 130,
+        "mbr_kbps": 450,
+        "spectral_efficiency": 2.0
+      },
+      "mMTC": {
+        "application_type": "massive_connectivity",
+        "slice_type": "mMTC",
+        "gbr_kbps": 20,
+        "mbr_kbps": 250,
+        "spectral_efficiency": 2.0
+      }
+    },
+    "mission_critical": {
+      "eMBB": {
+        "application_type": "mission_critical",
+        "slice_type": "eMBB",
+        "gbr_kbps": 8000,
+        "mbr_kbps": 25000,
+        "spectral_efficiency": 2.5
+      },
+      "URLLC": {
+        "application_type": "mission_critical",
+        "slice_type": "URLLC",
+        "gbr_kbps": 10400,
+        "mbr_kbps": 22500,
+        "spectral_efficiency": 2.5
+      },
+      "mMTC": {
+        "application_type": "mission_critical",
+        "slice_type": "mMTC",
+        "gbr_kbps": 1600,
+        "mbr_kbps": 12500,
+        "spectral_efficiency": 2.5
+      }
+    },
+    "secure_communication": {
+      "eMBB": {
+        "application_type": "secure_communication",
+        "slice_type": "eMBB",
+        "gbr_kbps": 3000,
+        "mbr_kbps": 6000,
+        "spectral_efficiency": 3.0
+      },
+      "URLLC": {
+        "application_type": "secure_communication",
+        "slice_type": "URLLC",
+        "gbr_kbps": 3900,
+        "mbr_kbps": 5400,
+        "spectral_efficiency": 3.0
+      },
+      "mMTC": {
+        "application_type": "secure_communication",
+        "slice_type": "mMTC",
+        "gbr_kbps": 600,
+        "mbr_kbps": 3000,
+        "spectral_efficiency": 3.0
+      }
+    },
+    "generic": {
+      "eMBB": {
+        "application_type": "generic",
+        "slice_type": "eMBB",
+        "gbr_kbps": 1000,
+        "mbr_kbps": 4000,
+        "spectral_efficiency": 3.5
+      },
+      "URLLC": {
+        "application_type": "generic",
+        "slice_type": "URLLC",
+        "gbr_kbps": 1300,
+        "mbr_kbps": 3600,
+        "spectral_efficiency": 3.5
+      },
+      "mMTC": {
+        "application_type": "generic",
+        "slice_type": "mMTC",
+        "gbr_kbps": 200,
+        "mbr_kbps": 2000,
+        "spectral_efficiency": 3.5
+      }
+    }
+  }
+}

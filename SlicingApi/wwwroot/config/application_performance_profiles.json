@@ -1,0 +1,163 @@
+{
+  "hd_video": {
+    "latency_ms": 20.0,
+    "reliability": 99.0,
+    "packet_loss_rate": 0.5,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "cloud_gaming": {
+    "latency_ms": 20.0,
+    "reliability": 99.5,
+    "packet_loss_rate": 0.1,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "factory_automation": {
+    "latency_ms": 0.5,
+    "reliability": 99.999,
+    "packet_loss_rate": 0.001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "smart_metering": {
+    "latency_ms": 100.0,
+    "reliability": 95.0,
+    "packet_loss_rate": 2.0,
+    "priority": "Level3",
+    "isolation": "Soft",
+    "scheduler": "RoundRobin"
+  },
+
+  "vr": {
+    "latency_ms": 5.0,
+    "reliability": 99.9,
+    "packet_loss_rate": 0.01,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "remote_surgery": {
+    "latency_ms": 1.0,
+    "reliability": 99.999,
+    "packet_loss_rate": 0.001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "surveillance_camera": {
+    "latency_ms": 100.0,
+    "reliability": 98.0,
+    "packet_loss_rate": 2.0,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "autonomous_car": {
+    "latency_ms": 5.0,
+    "reliability": 99.999,
+    "packet_loss_rate": 0.001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "autonomous_vehicle": {
+    "latency_ms": 5.0,
+    "reliability": 99.999,
+    "packet_loss_rate": 0.001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "voice_over_nr": {
+    "latency_ms": 10.0,
+    "reliability": 99.9,
+    "packet_loss_rate": 0.1,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "smart_city": {
+    "latency_ms": 200.0,
+    "reliability": 99.5,
+    "packet_loss_rate": 0.5,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "emergency_services": {
+    "latency_ms": 1.0,
+    "reliability": 99.999,
+    "packet_loss_rate": 0.001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "remote_education": {
+    "latency_ms": 30.0,
+    "reliability": 99.0,
+    "packet_loss_rate": 1.0,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "agriculture_monitoring": {
+    "latency_ms": 100.0,
+    "reliability": 95.0,
+    "packet_loss_rate": 3.0,
+    "priority": "Level3",
+    "isolation": "Soft",
+    "scheduler": "RoundRobin"
+  },
+  "smart_home": {
+    "latency_ms": 50.0,
+    "reliability": 98.0,
+    "packet_loss_rate": 2.0,
+    "priority": "Level3",
+    "isolation": "Soft",
+    "scheduler": "RoundRobin"
+  },
+  "logistics_tracking": {
+    "latency_ms": 30.0,
+    "reliability": 99.0,
+    "packet_loss_rate": 1.0,
+    "priority": "Level2",
+    "isolation": "Soft",
+    "scheduler": "ProportionalFair"
+  },
+  "massive_connectivity": {
+    "latency_ms": 100.0,
+    "reliability": 95.0,
+    "packet_loss_rate": 5.0,
+    "priority": "Level3",
+    "isolation": "Soft",
+    "scheduler": "RoundRobin"
+  },
+  "mission_critical": {
+    "latency_ms": 1.0,
+    "reliability": 99.9999,
+    "packet_loss_rate": 0.0001,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "secure_communication": {
+    "latency_ms": 5.0,
+    "reliability": 99.99,
+    "packet_loss_rate": 0.01,
+    "priority": "Level1",
+    "isolation": "Hard",
+    "scheduler": "WeightedRoundRobin"
+  },
+  "generic": {
+    "latency_ms": 10.0,
+    "reliability": 99.9,
+    "packet_loss_rate": 0.1,
+    "priority": "Level3",
+    "isolation": "Soft",
+    "scheduler": "RoundRobin"
+  }
+} 
